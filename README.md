@@ -1,92 +1,57 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-# Jeevash
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b0764,100:7c3aed&height=220&section=header&text=Hi&fontSize=80&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header banner: Hi" />
 
-**Cybersecurity Undergraduate · AI Systems & Full-Stack Security Engineer**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=I+build+things+for+web+and+desktop;3D+web+%7C+Python+apps+%7C+simulations;Exploring+game+dev+and+hardware" alt="I build things for web and desktop. 3D web, Python apps, simulations. Exploring game dev and hardware." />
 
-`Tamil Nadu, India` · Building autonomous AI interfaces and security-first architectures
+</div>
 
-[](https://github.com/JDDEVILTN101)
+## `> whoami`
 
+```yaml
+name: Hi
+role: Student @ Panimalar Engineering College
+location: Chennai, India
+builds: [3D web experiences, desktop apps, interactive simulations]
+exploring: [game development, electronics hardware, creative tech]
+```
 
-&lt;/div&gt;
+## ⚡ Featured Projects
 
----
+| Project | What it is | Stack |
+|---|---|---|
+| 🏎️ **McLaren P1 GTR Portfolio** | 3D-themed portfolio site, with video re-encoding and scroll optimization | Vite · Three.js · Cloudinary |
+| 🛡️ **Dark Devil Security Suite** | Windows desktop security app with scan, quarantine, firewall, VPN and optimization modules | Python · Tkinter · PyInstaller |
+| 🕳️ **Black Hole Simulation** | Interactive Kerr black hole with accretion disk and parameter controls | HTML5 Canvas · JavaScript |
+| 🔩 **ChipForge** | Web app project | Next.js 15 · Firebase |
 
-### Core Engineering Focus
+## 🚧 In the Lab
 
-| Domain | Focus Areas |
-| :--- | :--- |
-| **Security & Systems** | Offensive & defensive security fundamentals, Kali Linux, network analysis, and hardened auth/RBAC architectures |
-| **AI & Local RAG** | Voice-driven HUDs, Gemini API orchestration, and 100% offline RAG pipelines with Ollama & ChromaDB |
-| **Full-Stack Web** | Type-safe Next.js 15+, React, TypeScript, Tailwind CSS, and PostgreSQL/Prisma systems deployed on Vercel |
-| **Hardware & Tooling** | Embedded prototyping with ESP32/Arduino and Python automation for local diagnostics |
+- 🎙️ Setting up a **voice agent** with LiveKit
+- 🧾 Adding a serverless backend with role-based access to a **billing web app** (Netlify Functions)
 
----
+## 🧰 Tech Arsenal
 
-### Flagship Project
+<div align="center">
 
-#### `F.A.H.` — Personal AI Assistant
-> *Crimson-themed voice AI personal assistant engineered with a 3D reactive orb HUD, real-time voice synthesis, and dual cloud/offline intelligence.*
+<img src="https://skillicons.dev/icons?i=python,js,html,nextjs,threejs,vite,firebase,netlify,vercel,git&perline=5" alt="Python, JavaScript, HTML, Next.js, Three.js, Vite, Firebase, Netlify, Vercel, Git" />
 
-| Layer | Implementation |
-| :--- | :--- |
-| **Interface & HUD** | Next.js 3D reactive Crimson Core orb UI + standalone HTML5 Canvas simulation |
-| **Cloud Intelligence** | Gemini API (`gemini-4-hydrogen`) with configurable thinking-level and token-budget controls |
-| **Offline Local RAG** | Air-gapped local execution using Ollama, ChromaDB vector store, and FastAPI backend |
-| **Host Diagnostics** | Allowlisted local system task execution (`JD_ENABLE_LOCAL_TASKS`) and voice synthesis |
-| **Repository** | [github.com/JDDEVILTN101/\[FAH\_REPO\_NAME\]](https://www.google.com/search?q=https://github.com/JDDEVILTN101/%5BFAH_REPO_NAME%5D) |
+</div>
 
----
+## 📊 GitHub Activity
 
-### Technical Stack
+<div align="center">
 
-&lt;div align=&quot;center&quot;&gt;
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-**Languages & Frameworks**  
-
-
-
-
-
-
-
-
-**Data, AI & Infrastructure**  
-
-
-
-
-
-
-
-
-**Security & Hardware**  
-
-
-
-
-&lt;/div&gt;
+</div>
 
 ---
 
-### GitHub Telemetry
+<div align="center">
 
-&lt;div align=&quot;center&quot;&gt;
+**Open to collaborating on creative tech projects.**
 
-&lt;img height=&quot;165&quot; src=&quot;https://github-readme-stats.vercel.app/api?username=JDDEVILTN101&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=F85149&amp;icon_color=F85149&quot; alt=&quot;GitHub Stats&quot; /&gt;
-&lt;img height=&quot;165&quot; src=&quot;https://github-readme-stats.vercel.app/api/top-languages/?username=JDDEVILTN101&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=F85149&quot; alt=&quot;Top Languages&quot; /&gt;
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:3b0764,100:0d1117&height=120&section=footer" width="100%" alt="" />
 
-&lt;br /&gt;
-
-&lt;img src=&quot;https://streak-stats.demolab.com/?user=JDDEVILTN101&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=F85149&amp;fire=F85149&amp;currStreakLabel=F85149&quot; alt=&quot;GitHub Streak&quot; /&gt;
-
-&lt;/div&gt;
-
----
-
-&lt;div align=&quot;center&quot;&gt;
-
-&lt;sub&gt;Open to research & engineering collaborations in cybersecurity, local AI systems, and full-stack architecture.&lt;/sub&gt;
-
-&lt;/div&gt;
+</div>
